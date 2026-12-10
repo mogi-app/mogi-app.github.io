@@ -1,7 +1,7 @@
 // MOGI service worker
 // ملفات التطبيق: من الإنترنت أولاً (لتوصل التحديثات)، ومن النسخة المحفوظة إذا ما في إنترنت
 // مكتبة Firebase: من النسخة المحفوظة أولاً (رقم إصدارها ثابت)، حتى يفتح التطبيق بدون إنترنت
-const CACHE = 'mogi-v1.2';
+const CACHE = 'mogi-v1.3';
 const LIB = 'mogi-lib-10.12.2';
 const FONTS = 'mogi-fonts-2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'logo.png', 'icon-192.png', 'icon-512.png'];

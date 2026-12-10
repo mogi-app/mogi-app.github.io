@@ -70,7 +70,7 @@ button.sm{padding:4px 10px;font-size:12px}
 @media print{.of{min-width:0}}
 .of .oh{display:flex;direction:ltr;justify-content:space-between;align-items:stretch;gap:16px;margin-bottom:10px}
 .of .co{flex:1.05;text-align:center;line-height:1.45}
-.of .co img{height:62px;width:auto;display:block;margin:0 auto 4px}
+.of .co img{height:84px;width:auto;display:block;margin:0 auto 6px}
 .of .co .lg{font-weight:bold;font-size:16px;margin-bottom:3px;letter-spacing:.3px}
 .of .co .ln{font-size:11.5px}
 .of .fm{flex:1;display:flex;flex-direction:column}
@@ -82,7 +82,7 @@ button.sm{padding:4px 10px;font-size:12px}
 .of .cbox b{white-space:nowrap;min-width:108px}
 .of table.ot{width:100%;border-collapse:collapse;table-layout:fixed}
 .of table.ot th,.of table.ot td{border:1px solid #000;padding:3px 5px;font-size:12px;text-align:center;height:6.4mm;word-break:break-word}
-.of table.ot th{background:#FFC000;font-weight:bold;font-size:12.5px}
+.of table.ot th{background:#002060;color:#fff;font-weight:bold;font-size:12.5px}
 .of table.ot td.m{white-space:nowrap;direction:ltr;text-align:right}
 .of table.ot td.m span{float:left}
 .of table.ot .nm{font-size:10px;color:#333;font-weight:normal}
@@ -93,7 +93,7 @@ button.sm{padding:4px 10px;font-size:12px}
 .of .ft .sm div:nth-child(odd){border-inline-end:1px solid #000}
 .of .ft .sm div.m{direction:ltr;text-align:right;white-space:nowrap}
 .of .ft .sm div.m span{float:left}
-.of .ft .sm .fin{font-size:14px;background:#fff6d6}
+.of .ft .sm .fin{font-size:14px;background:#e8ecf5}
 .of .pcs{display:flex;justify-content:flex-end;gap:14px;border:1px solid #000;border-top:0;padding:5px 8px;font-weight:bold;font-size:13px}
 #modal .box.rcpt{max-width:340px;padding:14px}
 .stamp{position:absolute;top:40%;left:25%;font-size:64px;color:rgba(192,57,43,.25);transform:rotate(-20deg);font-weight:bold;pointer-events:none;z-index:6}
@@ -236,7 +236,7 @@ button.s{background:var(--panel2);color:var(--tx);border:1px solid var(--line2)}
 #modal .box .of{padding:18px}
 #modal .box .rc{padding:3mm}
 #modal .box .of th,#modal .box .of td{color:#000;background-color:transparent}
-#modal .box .of th{background:#FFC000}
+#modal .box .of th{background:#002060;color:#fff}
 #modal .box .of tr:hover td{background:transparent}
 .llogo{background:transparent!important}
 
@@ -395,7 +395,7 @@ const APPCHECK_KEY='';/* مفتاح reCAPTCHA Enterprise (Site key) لتفعيل
 const CONFIGURED=!!(FB_CONFIG.apiKey&&FB_CONFIG.projectId&&ADMIN_EMAIL);
 /* MOGI مشروع Firebase مستقل تماماً عن MK Kids */
 const DATA_ROOT='';
-const APP_VER='1.0';
+const APP_VER='1.1';
 document.addEventListener('keydown',e=>{if(e.key==='Escape')sideOpen(false)});
 /* ---------- العمل بدون إنترنت ----------
    المعاملات (بيع، إضافة كمية، مرتجع...) بتحتاج سيرفر. بدون إنترنت منقرأ من النسخة المحفوظة على الجهاز
@@ -642,7 +642,7 @@ const dshort=d=>new Date(d).toLocaleDateString('en-GB');
 const pad2=n=>String(n).padStart(2,'0');
 const ymOf=d=>d.getFullYear()+'-'+pad2(d.getMonth()+1);
 const todayStr=()=>{const d=new Date();return d.getFullYear()+'-'+pad2(d.getMonth()+1)+'-'+pad2(d.getDate())};
-const DEF={name:'MOGI',legal:'FSF TEKSTİL   SEVGİ FIRINCILAR',address:'MERKEZ: Akdeniz Mah. Necatibey Bulvarı\nKamil Tınas İş Hanı No:4 Kat: 7/701 Konak / İZMİR\nTel: +90 232 484 96 40 - KONAK V.D. 562 750 63 554\nŞUBE: Sururi Mah. Hocahanı Sok. Çifte Saraylar İş Hanı\nNo: 5/2 Fatih / İSTANBUL - Tel: +90 542 484 96 40\nInstagram: mogi',phone:'',tax:'',currency:'$',vat:0};
+const DEF={name:'MOGI',legal:'',address:'İZMİR MERKEZ: Necatibey Bulvarı. 1332 Sk.\nNo: 2/6 Çankaya / İzmir\nTELEFON: +90 232 484 51 06\nİSTANBUL ŞUBE: Sururi Mah. Hocahanı Sokak\nÇifte Saraylar İş Hanı No: 5/2 Fatih / İSTANBUL\nİnstagram: mogi_kanilla\nTELEFON: +90 542 484 96 40',phone:'',tax:'',currency:'$',vat:0};
 /* أقسام المقاسات الثلاثة (منفصلة) */
 const SZ=['3_7','8_12','13_14','1_4','5_8','9_12'];
 const szTag=z=>z?`<span class="pill sz">${esc(z)}</span>`:'';

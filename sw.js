@@ -1,9 +1,9 @@
 // MOGI service worker
 // ملفات التطبيق: من الإنترنت أولاً (لتوصل التحديثات)، ومن النسخة المحفوظة إذا ما في إنترنت
 // مكتبة Firebase: من النسخة المحفوظة أولاً (رقم إصدارها ثابت)، حتى يفتح التطبيق بدون إنترنت
-const CACHE = 'mogi-v1.1';
+const CACHE = 'mogi-v1.2';
 const LIB = 'mogi-lib-10.12.2';
-const FONTS = 'mogi-fonts-1';
+const FONTS = 'mogi-fonts-2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'logo.png', 'icon-192.png', 'icon-512.png'];
 const FB = 'https://www.gstatic.com/firebasejs/10.12.2/';
 const LIBS = ['firebase-app-compat.js', 'firebase-auth-compat.js', 'firebase-firestore-compat.js', 'firebase-app-check-compat.js'].map(f => FB + f);
